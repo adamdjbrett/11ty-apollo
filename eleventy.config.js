@@ -67,6 +67,6 @@ export default function(eleventyConfig) {
     htmlTemplateEngine: "njk",
     dataTemplateEngine: "njk",
     templateFormats: ["md", "njk", "html"],
-    dir: { input: "src", includes: "../_includes", data: "../_data", output: ".dev_site" }
+    dir: { input: "src", output: "_site" }
   };
 }
